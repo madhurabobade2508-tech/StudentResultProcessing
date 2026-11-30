@@ -1,0 +1,19 @@
+STUDENT REPORT CARD
+==============================
+Name: Madhura Bobade
+Roll Number: CO2603
+
+Java: 40/100
+DBMS: 50/100
+Operating System: 70/100
+Mathematics: 55/100
+Computer Networks: 78/100
+
+Total: 293/500
+Percentage: 58.60%
+Grade: C
+CGPA: 5.86
+Rank: 1
+
+------------------------------
+
